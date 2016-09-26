@@ -83,3 +83,8 @@ reset.cssというcssファイルに張り保存しましょう。
 __Google fontsの説明は下記を参照に__
 
 [OXY NOTES](http://oxynotes.com/?p=8121)
+
+また、下記サイトは基本的なことを網羅しているので
+少しボリュームがありますが未読の方は読んでみたほうがいいと思います
+
+[Webデザインレシピ](http://webdesignrecipes.com/web-developers-guide-to-getting-a-start-up-and-running/)
